@@ -2,16 +2,16 @@
 
 [Contact Info](https://github.com/Jayric/IN719/wiki/Contact-info)
 
-Basic server config
+[Basic server config](https://github.com/Jayric/IN719/wiki/Basic-Server-Config)
 
-app- server
+[app-server](https://github.com/Jayric/IN719/wiki/app-server)
 
-ad - server
+[ad-server](https://github.com/Jayric/IN719/wiki/ad-server)
 
-db - server
+[db-server](https://github.com/Jayric/IN719/wiki/db-server)
 
-mgmt -server
+[mgmt-server](https://github.com/Jayric/IN719/wiki/mgmt-server)
 
-storage - server
+[storage-server](https://github.com/Jayric/IN719/wiki/storage-server)
 
-SLA
+[SLA](https://github.com/Jayric/IN719/wiki/SLA)
