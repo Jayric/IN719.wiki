@@ -1,1 +1,1 @@
-# Jay and Richard sysadmin wiki
+# Jay and Richard Sysadmin Wiki
