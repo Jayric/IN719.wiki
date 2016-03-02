@@ -4,7 +4,7 @@ Aim to provide 99% uptime on all servers during weekdays 9am to 5pm.
 
 ##Contact
 
-### Service requexts, Incidents and feature requests
+### Service requests, Incidents and feature requests:
 
 Email: team1@rt.micro-agents.net
 
