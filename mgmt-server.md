@@ -37,7 +37,15 @@ run command "sudo puppet agent --test" to generate certs.
 ### check puppet master and puppet are inteacting correctly
 
 open a terminal on agent or master or both at same and run "sudo tail -f /var/log/syslog"
-this is usful to follow log and of whatis happeneing.
+this is usful to follow log and of what is happeneing on both systems.
+
+
+### Puppet manifests for agent software configuartions
+
+manifests and modules can be found here: https://github.com/Jayric/mgmtPuppet
+
+these contain configuration to get seftware on agents up to scratch if rebulding.
+-before applying these  configurations you will been to set each server up with puppet and and connect to manament puppet master. Also configuring inital host file on each fille will be required. this configuation can be found on each server wiki page.
 
 
 ###4/03/2016
