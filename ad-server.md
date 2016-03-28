@@ -30,7 +30,7 @@ Set up steps:
 
 3. Follow the wizard, and perform a Role-based or Feature-based Installation on the current server.
 
-4.Once you reach the point Server Roles, select Active Directory Domain Services and confirm the
+4. Once you reach the point Server Roles, select Active Directory Domain Services and confirm the
 selection all the way through the wizard to start the installation.
 
 5. Once the installation is complete, click the little yellow alert triangle (on the top right) and click
