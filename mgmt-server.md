@@ -2,6 +2,9 @@ Debian 3.2.65-1+deb7u1 x86_64
 
 IP: 10.25.1.52
 
+
+###For inital set up follow instructions found here : https://github.com/Jayric/IN719/wiki/Basic-Server-Config as the Mgmtserver is also and agent of itself.
+
 ###9/3/2016 Congigure MGMT server as a Puppet master.
 
 1. install Puppet master run "sudo apt-get puppetmaster"
