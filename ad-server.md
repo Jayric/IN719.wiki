@@ -2,33 +2,40 @@ Windows Server 2012 R2 Standard
 
 IP 10.25.1.54
 
-###2/03/2016
-Install Adds roll on server.
+###2/03/2016 - Set up domain controller
+configuration file can be found here: https://github.com/Jayric/IN719/blob/master/addsUnatendedinstallScript.txt
 
-Configured with:
+Set up steps:
+1. Open server manager.
 
-Install-ADDSForest `
+2. Click on the top right menu Manage and select Add Roles and Features.
 
--CreateDnsDelegation:$false `
+3. Follow the wizard, and perform a Role-based or Feature-based Installation on the current server.
 
--DatabasePath "C:\AD DS DATA\database" `
+4.Once you reach the point Server Roles, select Active Directory Domain Services and confirm the
+selection all the way through the wizard to start the installation.
 
--DomainMode "Win2012R2" `
+5. Once the installation is complete, click the little yellow alert triangle (on the top right) and click
+Promote this server to a domain controller". Another conguration wizard will start.
 
--DomainName "directory.micro-agents.net" `
+6. Choose to add a new forest. Use directory.micro-agents.net as domain name. Click next.
 
--DomainNetbiosName "DIRECTORY" `
+7. Set your functional levels to Windows Server 2012 R2. 
 
--ForestMode "Win2012R2" `
+8. Select the DNS server option.
 
--InstallDns:$true `
+9. Choose and note your restore password.- Saved in password database
 
--LogPath "C:\AD DS DATA\Logfiles" `
+10. Don't worry about the DNS delegation.
 
--NoRebootOnCompletion:$false `
+11. Leave Default netbios as it is.
 
--SysvolPath "C:\AD DS DATA\sysvol" `
+12. Set default paths for AD DS Data to: -DatabasePath "C:\AD DS DATA\database"  -DomainName "directory.micro-agents.net" -LogPath "C:\AD DS DATA\Logfiles" -SysvolPath "C:\AD DS DATA\sysvol" 
 
+13. Use the View Script option to save a script that can be used for an unattended install if you need to
+restore your domain. can be found here https://github.com/Jayric/IN719/blob/master/addsUnatendedinstallScript.txt
+
+14. Run the prerequisites check, you'll see some messages but your setup should pass. The click install and reboot.
 
 Added 2 ADDS user accounts, Jay and Richard and added these users to Domain Admin group.
 
