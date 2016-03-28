@@ -17,7 +17,27 @@ certname=mgmt.micro-agents.net
 ##connecting agents to puppet master
 1. install puppet by running "sudo apt-get install puppet"
 
-2.  
+2.  edit /etc/puppet/puppet.conf and add the following line under [main]
+
+server=mgmt.micro-agents.net
+
+run command "sudo puppet agent --test" to generate certs.
+
+3. restart the  the agent  "sudo /ect.ini.d/puppet restart" on debian and "sudo service puppet restart" on ubuntu.
+
+###Approve Agent certs on muppet master.
+
+1. run "sudo puppet cert --list" to show agents awaiting approval.
+
+2. to approve a agent run "puppet cert --sign ServerNameGoesHere"
+
+3. do this for each server you want to approve.
+
+
+### check puppet master and puppet are inteacting correctly
+
+open a terminal on agent or master or both at same and run "sudo tail -f /var/log/syslog"
+this is usful to follow log and of whatis happeneing.
 
 
 ###4/03/2016
