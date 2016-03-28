@@ -2,6 +2,24 @@ Windows Server 2012 R2 Standard
 
 IP 10.25.1.54
 
+###23/03/2016
+Windows puppet installation
+
+1. Download puppet for windows msi version 2.7.23 (version cannot be higher than puppet master version).
+ copy file to AD server, by mappting ot  //20.25.1.54/c$ create a folder and copy in msi.
+
+2. RDP onto server, run msi, follow prompts and enter mgmt.micro-agents.net as puppet master. complete instalation.
+
+3. install .net framwork 3.5(irequired to run puppet cmd promt and putty factor)
+
+4. open addroles and features, select add roll, find .net 3.5 select  and click next. this will take some time to install. once complete restart server.
+
+5. On the puppet master sign new key from this server, make sure the computer names match, if they dont refonfigure host files to match.
+
+
+
+
+
 ###2/03/2016 - Set up domain controller
 configuration file can be found here: https://github.com/Jayric/IN719/blob/master/addsUnatendedinstallScript.txt
 
@@ -37,11 +55,11 @@ restore your domain. can be found here https://github.com/Jayric/IN719/blob/mast
 
 14. Run the prerequisites check, you'll see some messages but your setup should pass. The click install and reboot.
 
-Added 2 ADDS user accounts, Jay and Richard and added these users to Domain Admin group.
+Add 2 ADDS user accounts, Jay and Richard and added these users to Domain Admin group.
 
-Created new Organisational unit called OwnCloud users. Added a domain user account to this named joe bloggs.
+Creat new Organisational unit called OwnCloud users. Added a domain user account to this named joe bloggs.
 
 Added creation scrip to github repo, also save ad password to keepass.
 
-Worked out command to shoe users in OwnCloud OU.
+ command to show users in OwnCloud OU.
 Get-ADUser -Filter * -SearchBase "ou=OwnCloud Users,dc=directory,dc=micro-agents,dc=net"
