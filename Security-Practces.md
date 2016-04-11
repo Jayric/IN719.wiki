@@ -1,1 +1,1 @@
-All Servers are updated weekly on saturday between 9am and 10am 
+All Servers are updated weekly on Saturday between 9am and 10am 
