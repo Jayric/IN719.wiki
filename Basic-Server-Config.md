@@ -17,12 +17,12 @@ On a Debian server: "10.25.1.52 MGMT mgmt.micro-agents.net
 On a Ubuntu or Windows server: "10.25.1.52 mgmt.micro-agents.net
 "
 
-### install and configure puppet - once done the mgmt will configure all other requirments automatically.
+### Install and configure puppet - once done the MGMT will configure all other requirements automatically.
 
-##connecting agents to puppet master
+##Connecting agents to puppet master
 1. install puppet by running "sudo apt-get install puppet"
 
-2.  edit /etc/puppet/puppet.conf and add the following line under [main]
+2. edit /etc/puppet/puppet.conf and add the following line under [main]
 
 server=mgmt.micro-agents.net
 
