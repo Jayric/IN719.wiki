@@ -39,7 +39,7 @@ run command "sudo puppet agent --test" to generate certs.
 3. do this for each server you want to approve.
 
 
-### check puppet master and puppet are interacting correctly
+### Check puppet master and puppet are interacting correctly
 
 open a terminal on agent or master or both at same and run "sudo tail -f /var/log/syslog"
 this is useful to follow log and of what is happening on both systems.
