@@ -42,5 +42,5 @@ run command "sudo puppet agent --test" to generate certs.
 ### check puppet master and puppet are inteacting correctly
 
 open a terminal on agent or master or both at same and run "sudo tail -f /var/log/syslog"
-this is usful to follow log and of what is happeneing on both systems.
+this is useful to follow log and of what is happening on both systems.
 
