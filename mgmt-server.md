@@ -11,8 +11,8 @@ IP: 10.25.1.52
 
 2. open /etc/puppet.puppet.conf and add the following
 
-[master]
-certname=mgmt.micro-agents.net
+    [master]
+    certname=mgmt.micro-agents.net
 
 3. create file .etc/puppet/manifests/site.pp - leave empty for now, this will be configured when we start pushing out configurations with puppet master.
 
@@ -22,9 +22,9 @@ certname=mgmt.micro-agents.net
 
 2.  edit /etc/puppet/puppet.conf and add the following line under [main]
 
-server=mgmt.micro-agents.net
+    server=mgmt.micro-agents.net
 
-run command "sudo puppet agent --test" to generate certs.
+    run command "sudo puppet agent --test" to generate certs.
 
 3. restart the  the agent  "sudo /ect.ini.d/puppet restart" on debian and "sudo service puppet restart" on ubuntu.
 
