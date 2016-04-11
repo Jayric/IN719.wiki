@@ -30,7 +30,7 @@ run command "sudo puppet agent --test" to generate certs.
 
 3. restart the  the agent  "sudo /ect.ini.d/puppet restart" on debian and "sudo service puppet restart" on ubuntu.
 
-###Approve Agent certs on muppet master.
+###Approve Agent certs on puppet master.
 
 1. run "sudo puppet cert --list" to show agents awaiting approval.
 
