@@ -9,12 +9,12 @@ All passwords are stored in KeePass database that each user has acces to via One
 
 ###Hosts file
 
-each server requires the hosts file to have the following entry added:
+Each server requires the hosts file to have the following entry added:
 
-on a debian server: "10.25.1.52 mgmt mgmt.micro-agents.net
+On a Debian server: "10.25.1.52 MGMT mgmt.micro-agents.net
 "
 
-On a Ubuntu or windows server"10.25.1.52 mgmt.micro-agents.net
+On a Ubuntu or Windows server: "10.25.1.52 mgmt.micro-agents.net
 "
 
 ### install and configure puppet - once done the mgmt will configure all other requirments automatically.
