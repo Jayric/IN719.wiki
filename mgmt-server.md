@@ -57,7 +57,31 @@ next follow the instructions below to get nagios working correctly.
 -Puppet will and install nagios and the nrpe pluggin in all servers stated in the /etc/nagios3/manifestsnodes.pp file
 - but it will not configure nagios correctly until all the file in the /etc/nagios3/con.d have there permission changed to '644 root root' manually. this is due to a bug in older version of nagios that when puppet creates a configuration file for nagios it sets the permissions to 600. 
 
-###4/03/2016
+### configure MySql monitoring
+The sql monitirng configuration should come down from puppet apart from creating a dummy account in sql which is required for monitoring via nagios.  log on tothe db server run in an acocunt that can create user acoutns in mysql and create the following
+
+### SQL monitoring via nagios.
+The mySQL servive monitoring function from nagios with start working once a dummy account is set up. Once puppet and nagios are up and running, set up a dummy account in mysql for nagios to use.
+
+-CREATE USER 'nagios'@'localhost' IDENTIFIED BY 'passwordinpasswordmanager'
+
+Once this account has been created you will also need to manually add these details to the file /etc/nagios3/resources.cfg 
+
+$USER3$=nagios
+$USER4$=password from password manager.
+
+### puppet nagios complete
+once the above is complete you will need to restart the nagios and puppet service on all servers
+
+debian mgmt 'sudo /etc/init.d/puppet restart && sudo /etc/init.d/nagios3 restart'
+debian normal server 'sudo /etc/init.d/puppet restart && sudo /etc/init.d/nagios-nrpe-server restart'
+ubuntu 'sudo service puppet restart && service nagios-nrpe-server restart'
+
+
+
+
+###4/03/2016 
+
 
 Created interactive_cowsay_package. this is located in our git hub repo.
 
