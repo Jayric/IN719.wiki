@@ -50,6 +50,12 @@ manifests and modules can be found here: https://github.com/Jayric/mgmtPuppet
 these contain configuration to get software on agents up to scratch if rebuilding.
 -before applying these  configurations you will been to set each server up with puppet and and connect to management puppet master. Also configuring initial host file on each file will be required. This configuration can be found on each server wiki page.
 
+-Copy the manifest and module folder into /etc/puppet then restart the puppet service.
+next follow the instructions below to get nagios working correctly.
+
+### Configure and install nagios
+-Puppet will and install nagios and the nrpe pluggin in all servers stated in the /etc/nagios3/manifestsnodes.pp file
+- but it will not configure nagios correctly until all the file in the /etc/nagios3/con.d have there permission changed to '644 root root' manually. this is due to a bug in older version of nagios that when puppet creates a configuration file for nagios it sets the permissions to 600. 
 
 ###4/03/2016
 
