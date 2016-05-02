@@ -11,4 +11,3 @@ Email: team1@rt.micro-agents.net
 All requests will be managed via RT Incident managment system.
 
 
-Ops Document Avaliable here: https://github.com/Jayric/IN719/blob/master/OpsDoc.docx
