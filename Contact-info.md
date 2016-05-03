@@ -1,4 +1,4 @@
-Hours avaliable 9am to 5pm weekdays. 
+Hours available 9am to 5pm weekdays. 
 
 Alternating weeks for emegenceys after hours.
 
