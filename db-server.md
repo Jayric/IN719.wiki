@@ -27,17 +27,17 @@ https://github.com/Jayric/mgmtPuppet/blob/master/modules/mysql/manifests/install
 
 https://github.com/Jayric/mgmtPuppet/blob/master/modules/mysql/manifests/config.pp
 
-4. mysql::service
+4. Mysql service File checks that the Mysql service is running and restarts if required.
 
 https://github.com/Jayric/mgmtPuppet/blob/master/modules/mysql/manifests/service.pp
 
-5. combine classes in the init.pp file.
+5. Combine classes in the init.pp file.
 
 https://github.com/Jayric/mgmtPuppet/blob/master/modules/mysql/manifests/init.pp
 
 
 
-6. add module to be pushed out top the db server by eding the file /ect/puppet/manifest/nodes.pp
+6. Add module to be pushed out top the db server by editing the file /ect/puppet/manifest/nodes.pp
 
 https://github.com/Jayric/mgmtPuppet/blob/master/manifests/nodes.pp
 
