@@ -1,9 +1,9 @@
 Hours available 9am to 5pm weekdays. 
 
-Alternating weeks for emegenceys after hours.
+Alternating weeks for emergences after hours.
 
 ### Jay
-email: watphv1@student.op.ac.nz
+Email: watphv1@student.op.ac.nz
 
 ### Richard
-email: hornerb1@student.op.ac.nz
+Email: hornerb1@student.op.ac.nz
