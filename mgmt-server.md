@@ -5,14 +5,15 @@ IP: 10.25.1.52
 
 ###For initial set up follow instructions found here : https://github.com/Jayric/IN719/wiki/Basic-Server-Config as the Mgmtserver is also and agent of itself.
 
-###9/3/2016 Configure MGMT server as a Puppet master.
+###Configure MGMT server as a Puppet master.
 
 1. install Puppet master run "sudo apt-get puppetmaster"
 
 2. open /etc/puppet.puppet.conf and add the following
-
+```
     [master]
     certname=mgmt.micro-agents.net
+```
 
 3. create file .etc/puppet/manifests/site.pp - leave empty for now, this will be configured when we start pushing out configurations with puppet master.
 
@@ -21,18 +22,18 @@ IP: 10.25.1.52
 1. install puppet by running "sudo apt-get install puppet"
 
 2.  edit /etc/puppet/puppet.conf and add the following line under [main]
-
+```
     server=mgmt.micro-agents.net
 
     run command "sudo puppet agent --test" to generate certs.
-
+```
 3. restart the  the agent  "sudo /ect.ini.d/puppet restart" on debian and "sudo service puppet restart" on ubuntu.
 
 ###Approve Agent certs on puppet master.
 
-1. run "sudo puppet cert --list" to show agents awaiting approval.
+1. run ```"sudo puppet cert --list"``` to show agents awaiting approval.
 
-2. to approve a agent run "puppet cert --sign ServerNameGoesHere"
+2. to approve a agent run ```"puppet cert --sign ServerNameGoesHere"```
 
 3. do this for each server you want to approve.
 
@@ -62,30 +63,22 @@ The sql monitirng configuration should come down from puppet apart from creating
 
 ### SQL monitoring via nagios.
 The mySQL servive monitoring function from nagios with start working once a dummy account is set up. Once puppet and nagios are up and running, set up a dummy account in mysql for nagios to use.
-
+```
 -CREATE USER 'nagios'@'localhost' IDENTIFIED BY 'passwordinpasswordmanager'
-
+```
 Once this account has been created you will also need to manually add these details to the file /etc/nagios3/resources.cfg 
-
+```
 $USER3$=nagios
 $USER4$=password from password manager.
-
+```
 ### puppet nagios complete
 once the above is complete you will need to restart the nagios and puppet service on all servers
-
+```
 debian mgmt 'sudo /etc/init.d/puppet restart && sudo /etc/init.d/nagios3 restart'
 debian normal server 'sudo /etc/init.d/puppet restart && sudo /etc/init.d/nagios-nrpe-server restart'
 ubuntu 'sudo service puppet restart && service nagios-nrpe-server restart'
+```
 
 
 
-
-###4/03/2016 
-
-
-Created interactive_cowsay_package. this is located in our git hub repo.
-
-Interactive_cowsay_package requires installing cowsay first buy running apt-get install cowsay
-
-then install by running dpkg -i interactive-cowsay-1.0.deb
  
