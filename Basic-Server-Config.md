@@ -27,7 +27,7 @@ server=mgmt.micro-agents.net
 
 run command "sudo puppet agent --test" to generate certs.
 
-3. restart the  the agent  "sudo /ect.ini.d/puppet restart" on debian and "sudo service puppet restart" on Ubuntu.
+3. restart the  the agent  "sudo /ect/init.d/puppet restart" on debian and "sudo service puppet restart" on Ubuntu.
 
 ###Approve Agent certs on puppet master.
 
