@@ -14,8 +14,6 @@
 
 [storage-server](https://github.com/Jayric/IN719/wiki/storage-server)
 
-[SLA](https://github.com/Jayric/IN719/wiki/SLA)
-
 [Policy and Procedures](https://github.com/Jayric/IN719/wiki/Policy-and-Procedure)
 
 [Security Practices](https://github.com/Jayric/IN719/wiki/Security-Practces)
