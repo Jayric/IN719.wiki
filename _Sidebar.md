@@ -15,3 +15,5 @@
 [storage-server](https://github.com/Jayric/IN719/wiki/storage-server)
 
 [Security Practices](https://github.com/Jayric/IN719/wiki/Security-Practces)
+
+[Troubleshooting](https://github.com/Jayric/IN719/wiki/TroubleShooting)
