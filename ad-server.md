@@ -6,15 +6,15 @@ IP 10.25.1.54
 Windows puppet installation
 
 1. Download puppet for windows msi version 2.7.23 (version cannot be higher than puppet master version).
- copy file to AD server, by mappting ot  //20.25.1.54/c$ create a folder and copy in msi.
+ copy file to AD server, by mapping to  //10.25.1.54/c$ create a folder and copy in msi.
 
-2. RDP onto server, run msi, follow prompts and enter mgmt.micro-agents.net as puppet master. complete instalation.
+2. RDP onto server, run msi, follow prompts and enter mgmt.micro-agents.net as puppet master. complete installation.
 
-3. install .net framwork 3.5(irequired to run puppet cmd promt and putty factor)
+3. install .net framework 3.5(required to run puppet cmd prompt and putty factor)
 
-4. open addroles and features, select add roll, find .net 3.5 select  and click next. this will take some time to install. once complete restart server.
+4. open add roles and features, select add roll, find .net 3.5 select  and click next. this will take some time to install. once complete restart server.
 
-5. On the puppet master sign new key from this server, make sure the computer names match, if they dont refonfigure host files to match.
+5. On the puppet master sign new key from this server, make sure the computer names match, if they don't reconfigure host files to match.
 
 
 
@@ -34,7 +34,7 @@ Set up steps:
 selection all the way through the wizard to start the installation.
 
 5. Once the installation is complete, click the little yellow alert triangle (on the top right) and click
-Promote this server to a domain controller". Another conguration wizard will start.
+Promote this server to a domain controller". Another configuration wizard will start.
 
 6. Choose to add a new forest. Use directory.micro-agents.net as domain name. Click next.
 
@@ -57,9 +57,9 @@ restore your domain. can be found here https://github.com/Jayric/IN719/blob/mast
 
 Add 2 ADDS user accounts, Jay and Richard and added these users to Domain Admin group.
 
-Creat new Organisational unit called OwnCloud users. Added a domain user account to this named joe bloggs.
+Crate new Organisational unit called Own Cloud users. Added a domain user account to this named Joe bloggs.
 
 Added creation scrip to github repo, also save ad password to keepass.
 
- command to show users in OwnCloud OU.
+ command to show users in Own Cloud OU.
 Get-ADUser -Filter * -SearchBase "ou=OwnCloud Users,dc=directory,dc=micro-agents,dc=net"
