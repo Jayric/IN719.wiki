@@ -59,10 +59,10 @@ next follow the instructions below to get nagios working correctly.
 - but it will not configure nagios correctly until all the file in the /etc/nagios3/con.d have there permission changed to '644 root root' manually. this is due to a bug in older version of nagios that when puppet creates a configuration file for nagios it sets the permissions to 600. 
 
 ### configure MySql monitoring
-The sql monitirng configuration should come down from puppet apart from creating a dummy account in sql which is required for monitoring via nagios.  log on tothe db server run in an acocunt that can create user acoutns in mysql and create the following
+The sql monitirng configuration should come down from puppet apart from creating a dummy account in sql which is required for monitoring via nagios.
 
 ### SQL monitoring via nagios.
-The mySQL servive monitoring function from nagios with start working once a dummy account is set up. Once puppet and nagios are up and running, set up a dummy account in mysql for nagios to use.
+The mySQL servive monitoring function from nagios will start working once a dummy account is set up. Once puppet and nagios are up and running, set up a dummy account in mysql on the db server for nagios to use.
 ```
 -CREATE USER 'nagios'@'localhost' IDENTIFIED BY 'passwordinpasswordmanager'
 ```
