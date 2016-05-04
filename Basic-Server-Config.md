@@ -7,6 +7,9 @@ Each user has their own account on each server with their first name as the user
 ###Password Management
 All passwords are stored in the KeePass database that each user has access to via One-drive, with an agreed upon password to access.
 
+###Hostname file
+Each server needs to know its Fully qualified hostname. eg for the db server its fully qualified name is db.micro-agents.net For each server add their equivalent name to /etc/hostname (remove any existing names that are already in /etc/hostname).
+
 ###Hosts file
 Each server requires the hosts file to have the following entry added:
 
