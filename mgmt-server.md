@@ -3,7 +3,7 @@ Debian 3.2.65-1+deb7u1 x86_64
 IP: 10.25.1.52
 
 
-###For initial set up follow instructions found here : https://github.com/Jayric/IN719/wiki/Basic-Server-Config as the Mgmtserver is also and agent of itself.
+###For initial set up follow instructions found here : https://github.com/Jayric/IN719/wiki/Basic-Server-Config as the Mgmt server is also and agent of itself.
 
 ###Configure MGMT server as a Puppet master.
 
@@ -15,27 +15,28 @@ IP: 10.25.1.52
     certname=mgmt.micro-agents.net
 ```
 
-3. create file .etc/puppet/manifests/site.pp - leave empty for now, this will be configured when we start pushing out configurations with puppet master.
+3. create file /etc/puppet/manifests/site.pp - leave empty for now, this will be configured when we start pushing out configurations with puppet master.
 
 
 ##Connecting agents to puppet master
 1. install puppet by running "sudo apt-get install puppet"
 
 2.  edit /etc/puppet/puppet.conf and add the following line under [main]
-```
-    server=mgmt.micro-agents.net
 
-    run command "sudo puppet agent --test" to generate certs.
 ```
-3. restart the  the agent  "sudo /ect.ini.d/puppet restart" on debian and "sudo service puppet restart" on ubuntu.
+server=mgmt.micro-agents.net
+run command "sudo puppet agent --test" to generate certs.
+```
+
+3. Restart the agent "sudo /ect/init.d/puppet restart" on debian and "sudo service puppet restart" on ubuntu.
 
 ###Approve Agent certs on puppet master.
 
-1. run ```"sudo puppet cert --list"``` to show agents awaiting approval.
+1. Run ```"sudo puppet cert --list"``` to show agents awaiting approval.
 
-2. to approve a agent run ```"puppet cert --sign ServerNameGoesHere"```
+2. To approve a agent run ```"puppet cert --sign ServerNameGoesHere"```
 
-3. do this for each server you want to approve.
+3. Do this for each server you want to approve.
 
 
 ### Check puppet master and puppet are interacting correctly
