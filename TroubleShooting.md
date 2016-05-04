@@ -11,6 +11,23 @@ command[check_mem]=/usr/lib/nagios/plugins/check_mem -f -w 20 -c 10
 ```
 Restart the puppet and nagios.
 
-### Troubleshooting Puppet agents  --work in progress
-sudo puppet clean app.micro-agents.net on the master. then killall puppet on app server. then clearing puppet certs on app server with "rm -r $(puppet agent --configprint ssldir) then connecting the app agent to the master again  "sudo puppet agent --server=mgmt.micro-agents.net --daemonize --verbose"
+### Troubleshooting Puppet agents  
+
+If you find you  need to re-authorise an agent with the master, eg authentication erros in the sys log of ether server do the following.
+
+On the master first remove an agent that is giving trouble.
+```
+sudo puppet clean app.micro-agents.net
+```
+then stop all puppet services on the agent server.
+
+```
+sudo killall puppet
+```
+
+Next you need to clean the stored puppet master certificates off the agent sever that is giving trouble.
+```
+"rm -r $(puppet agent --configprint ssldir)
+```
+once the above steps are complete you can the frollow the instructions here to connect the agent with the master again. https://github.com/Jayric/IN719/wiki/Basic-Server-Config#connecting-agents-to-puppet-master
 
