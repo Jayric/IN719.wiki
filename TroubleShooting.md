@@ -17,7 +17,7 @@ If you find you  need to re-authorise an agent with the master, eg authenticatio
 
 On the master first remove an agent that is giving trouble.
 ```
-sudo puppet clean app.micro-agents.net
+sudo puppet cert clean app.micro-agents.net
 ```
 then stop all puppet services on the agent server.
 
