@@ -2,8 +2,35 @@ Windows Server 2012 R2 Standard
 
 IP 10.25.1.54
 
-###23/03/2016
-Windows puppet installation
+### Baclua install and config
+ 1. Get the instaltion files for bacula from "I:\COURSES\EAD\AITEIT3\BITY3\IN719 Systems Administration\Software\bacula-enterprise-win64-6.0.6.exe"
+
+2. Run the installer and select "Automatic" Instalation type.
+
+3. On the next screen select "Client", leave the defaults settings and click next.
+
+4. A screen will appear requesting Storage server details, these can be found here: https://github.com/Jayric/mgmtPuppet/blob/master/modules/bacula-storage/files/bacula-sd.conf
+
+Configure the firewall to allow Bacular director to connect
+
+1. Open "Windows firewall with advanced security"
+
+2. Click on "Inbound Rules" on the left hand side.
+
+3. Then click "New Rule" from the right hand side.
+
+4. Select the radio button "port".
+
+5. On the next screnen select TCP and enter port number 9102.
+
+6. On the next screen slecet allow the connection, click next.
+
+7. Set the rule to apply to Domain networks only.
+
+8. Give the rule a meaningful name and click finish.
+
+
+### Windows puppet installation
 
 1. Download puppet for windows msi version 2.7.23 (version cannot be higher than puppet master version).
  copy file to AD server, by mapping to  //10.25.1.54/c$ create a folder and copy in msi.
@@ -20,7 +47,7 @@ Windows puppet installation
 
 
 
-###2/03/2016 - Set up domain controller
+### Set up domain controller
 configuration file can be found here: https://github.com/Jayric/IN719/blob/master/addsUnatendedinstallScript.txt
 
 Set up steps:
