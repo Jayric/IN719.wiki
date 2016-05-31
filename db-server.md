@@ -57,5 +57,5 @@ CREATE DATABASE owncloud;
 
 GRANT ALL PRIVILEGES ON owncloud.* TO owncloud@'%';
 
-Also Make sure that you can connect to the database from the App machine.
+***Also Make sure that you can connect to the database from the App machine.***
 
