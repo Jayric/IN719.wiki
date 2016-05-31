@@ -46,3 +46,14 @@ This insures the db server gets the default modules as well as the custom MySQL 
 
 
 7. On the DB server restart the puppet module and check the logs /var/log/syslog for installation activity of MySQL
+
+###31/05/2016
+
+#Set-Up the Database for ownCloud.
+
+CREATE USER owncloud@'%' IDENTIFIED BY 'someReasonablyComplexPassword';
+CREATE DATABASE owncloud;
+GRANT ALL PRIVILEGES ON owncloud.* TO owncloud@'%';
+
+Also Make sure that you can connect to the database from the App machine.
+
